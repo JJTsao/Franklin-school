@@ -21,6 +21,12 @@ npm run build
 
 建置結果會安全覆寫到 `dist/`，不轉譯、不雜湊，也不改寫資源路徑。建置程序會同步檢查所有相對資源是否存在，以及內嵌腳本是否能正確解析。
 
+## 發布位置
+
+- 正式站：https://franklin-yunlin.github.io/（repo：`Franklin-Yunlin/Franklin-Yunlin.github.io`，內容為 `dist/`）。
+- 本 repo 的 GitHub Pages（https://jjtsao.github.io/Franklin-school/）只發布 `redirect/` 的轉址頁，自動導向正式站，避免 Google 把兩站視為重複網頁。預覽請用 `npm run dev`。
+- 要恢復線上預覽，把 `.github/workflows/deploy-pages.yml` 的 `path` 改回 `dist`。
+
 ## 主要檔案
 
 - `index.html`：頁面內容與語意結構
